@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pour toi ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- PAGE 1 -->
+
+<div id="page1" class="page active">
+  <h1>J'ai quelque chose à te dire Kè mwen...❤️😍🫂</h1>
+  <button onclick="nextPage()">Clique ici</button>
+</div>
+
+<!-- PAGE 2 -->
+
+<div id="page2" class="page">
+  <h1>Mais avant ça mon coeur...❤️😍🫂</h1>
+  <button onclick="nextPage()">Continue</button>
+</div>
+
+<!-- PAGE 3 -->
+
+<div id="page3" class="page">
+  <h1>Est-ce que tu es prête pour une surprise ? 😌</h1>
+  <button onclick="nextPage()">Oui ❤️</button>
+  <button id="noBtn">Non 😅</button>
+</div>
+
+<!-- PAGE 4 -->
+
+<div id="page4" class="page">
+  <h1 id="text"></h1>
+  <button onclick="nextPage()">Continue ❤️</button>
+</div>
+
+<!-- PAGE 5 -->
+
+<div id="page5" class="page">
+  <canvas id="canvas"></canvas>
+</div>
+
+<audio autoplay loop>
+  <source src="/Kè Mwen.MP3" type="audio/mpeg">
+</audio>
+
+<script src="script.js"></script>
+
+</body>
+</html>
